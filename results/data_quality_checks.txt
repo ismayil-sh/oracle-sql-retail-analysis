@@ -1,0 +1,47 @@
+
+=== 1. Row counts ===
+
+TABLE_NAME       ROW_COUNT
+--------------- ----------
+regions                  9
+cities                  12
+categories               5
+subcategories           14
+products                48
+stores                  16
+employees              153
+customers            15200
+orders               39734
+order_items          66436
+payments             39524
+product_returns       2591
+sales_targets          373
+
+=== 2. Business-rule checks (violations must be 0) ===
+
+CHECK_NAME                                                             VIOLATIONS STATUS
+---------------------------------------------------------------------- ---------- ------
+Every order has at least one order line                                         0 PASS
+Completed order is fully paid (difference <= 0.01 AZN per line)                 0 PASS
+Cancelled order has no payment                                                  0 PASS
+Payment is not dated before its order                                           0 PASS
+In-store order has a sales associate, online order has none                     0 PASS
+Associate works at that store and was employed on the order date                0 PASS
+Order placed while the store was open                                           0 PASS
+Product sold only between launch and discontinuation                            0 PASS
+Customer signed up on or before the first order                                 0 PASS
+Returned only from completed orders, within 30 days                             0 PASS
+Returned quantity does not exceed sold quantity                                 0 PASS
+Refund = returned quantity x net unit price (+/- 0.01)                          0 PASS
+Every store has a target for each month it was open in 2024-2025                0 PASS
+Order lines priced at or below the current list price                           0 PASS
+
+=== 3. Missing values (expected, documented NULLs) ===
+
+COLUMN_NAME                  NULL_ROWS   NULL_PCT REASON
+--------------------------- ---------- ---------- ---------------------------------
+customers.gender                  1109        7.3 Business customers + not provided
+customers.birth_date              1465        9.6 Business customers + not provided
+customers.company_name           14432       94.9 Retail customers
+orders.employee_id               17433       43.9 Online orders
+payments.installment_months      33380       84.5 Not an instalment payment

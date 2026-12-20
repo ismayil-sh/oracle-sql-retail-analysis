@@ -1,0 +1,17 @@
+store_id,store_name,store_type,sales_channel,city_id,open_date,close_date,floor_area_sqm
+1,Baku 28 Mall,PHYSICAL,In-Store,1,2018-05-01,,1400
+2,Baku Ganjlik,PHYSICAL,In-Store,1,2019-03-01,,1100
+3,Baku Yasamal,PHYSICAL,In-Store,1,2020-09-01,,750
+4,Baku Khatai,PHYSICAL,In-Store,1,2021-04-01,,700
+5,Sumgait Center,PHYSICAL,In-Store,2,2019-10-01,,650
+6,Khirdalan,PHYSICAL,In-Store,3,2024-04-15,,420
+7,Ganja Central,PHYSICAL,In-Store,4,2019-06-01,,800
+8,Mingachevir,PHYSICAL,In-Store,5,2020-04-01,,450
+9,Shaki,PHYSICAL,In-Store,7,2021-05-01,,380
+10,Lankaran,PHYSICAL,In-Store,9,2020-11-01,,480
+11,Guba,PHYSICAL,In-Store,10,2021-07-01,,360
+12,Shirvan,PHYSICAL,In-Store,11,2024-09-01,,400
+13,Nakhchivan,PHYSICAL,In-Store,12,2020-08-01,,520
+14,Website,ONLINE,Website,,2019-01-01,,
+15,Mobile App,ONLINE,Mobile App,,2023-06-15,,
+16,Marketplace (Partner),ONLINE,Marketplace,,2021-02-01,,

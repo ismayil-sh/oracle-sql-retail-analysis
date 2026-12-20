@@ -1,0 +1,14 @@
+# SQL*Loader logs and rejected-row files (recreated on every run)
+sql/02_load/logs/
+*.bad
+*.log
+
+# local secrets - never commit
+*.secret
+.env
+
+# editor / OS files
+.vscode/
+*.swp
+Thumbs.db
+desktop.ini
